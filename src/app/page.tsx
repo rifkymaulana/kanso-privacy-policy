@@ -97,14 +97,14 @@ function SummaryIcon({ kind }: { kind: SummaryItem["icon"] }) {
   switch (kind) {
     case "device":
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <rect x="6" y="2.5" width="12" height="19" rx="2.5" />
           <line x1="10.5" y1="18" x2="13.5" y2="18" />
         </svg>
       );
     case "server":
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <rect x="3" y="4" width="18" height="6" rx="1.5" />
           <rect x="3" y="14" width="18" height="6" rx="1.5" />
           <line x1="3" y1="3" x2="21" y2="21" />
@@ -112,14 +112,14 @@ function SummaryIcon({ kind }: { kind: SummaryItem["icon"] }) {
       );
     case "shield":
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="M12 3l7 3v5.5c0 4.5-3 8.3-7 9.5-4-1.2-7-5-7-9.5V6l7-3z" />
           <path d="M9.5 12.2l1.8 1.8 3.4-3.6" />
         </svg>
       );
     case "key":
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <circle cx="8.5" cy="14" r="3.5" />
           <path d="M11.3 11.7L19 4m0 0h-3.5M19 4v3.5" />
         </svg>
